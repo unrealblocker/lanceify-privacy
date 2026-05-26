@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de Confidentialité — Lanceify</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0f0f13;
+      color: #e2e8f0;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+    .header {
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      padding: 48px 24px 32px;
+      text-align: center;
+      margin: 0 -16px 40px;
+    }
+    .header h1 { font-size: 28px; font-weight: 800; color: #fff; margin-bottom: 8px; }
+    .header p  { color: rgba(255,255,255,0.75); font-size: 14px; }
+    .container { max-width: 720px; margin: 0 auto; }
+    h2 {
+      font-size: 18px; font-weight: 700;
+      color: #818cf8; margin: 36px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #1e1e2e;
+    }
+    p  { color: #cbd5e1; margin-bottom: 12px; font-size: 15px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { color: #cbd5e1; font-size: 15px; margin-bottom: 6px; }
+    a  { color: #818cf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .card {
+      background: #1e1e2e;
+      border: 1px solid #2a2a3e;
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin: 16px 0;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(99,102,241,0.2);
+      color: #818cf8;
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .updated { text-align: center; color: #6b7280; font-size: 13px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <h1>🚀 Lanceify</h1>
+  <p>Politique de Confidentialité</p>
+</div>
+
+<div class="container">
+
+  <span class="badge">Dernière mise à jour : mai 2026</span>
+
+  <p>
+    Bienvenue sur Lanceify. Nous prenons la protection de tes données très au sérieux.
+    Cette politique explique quelles données nous collectons, pourquoi, et comment nous les utilisons.
+  </p>
+
+  <h2>1. Qui sommes-nous ?</h2>
+  <div class="card">
+    <p><strong>Lanceify</strong> est une application mobile d'accompagnement entrepreneurial.</p>
+    <p>Contact : <a href="mailto:contact@lanceify.app">contact@lanceify.app</a></p>
+  </div>
+
+  <h2>2. Données collectées</h2>
+  <p>Lanceify collecte uniquement ce qui est nécessaire au fonctionnement de l'app :</p>
+  <ul>
+    <li><strong>Prénom</strong> — pour personnaliser ton expérience</li>
+    <li><strong>Profil utilisateur</strong> — type (étudiant/salarié/sans emploi), compétences, objectif financier</li>
+    <li><strong>Progression</strong> — tâches complétées, streak, niveau, jour actuel</li>
+    <li><strong>Préférences</strong> — langue, thème, notifications</li>
+    <li><strong>Projet / description</strong> — pour personnaliser le coaching IA (Launch uniquement)</li>
+  </ul>
+  <p>
+    <strong>Ces données sont stockées localement sur ton appareil</strong> (AsyncStorage).
+    Elles ne sont pas envoyées sur nos serveurs ni partagées avec des tiers.
+  </p>
+
+  <h2>3. Données non collectées</h2>
+  <div class="card">
+    <p>Nous ne collectons <strong>pas</strong> :</p>
+    <ul>
+      <li>Adresse e-mail ou mot de passe</li>
+      <li>Numéro de téléphone</li>
+      <li>Données de localisation</li>
+      <li>Contacts ou photos</li>
+      <li>Données de navigation ou publicités</li>
+      <li>Identifiants publicitaires (IDFA)</li>
+    </ul>
+  </div>
+
+  <h2>4. Intelligence Artificielle (Coach IA)</h2>
+  <p>
+    Lanceify utilise <strong>l'API Claude d'Anthropic</strong> pour le coach IA et la personnalisation des tâches.
+    Lorsque tu envoies un message au coach ou demandes une personnalisation IA :
+  </p>
+  <ul>
+    <li>Le contenu de ton message et ton profil (anonymisé) sont transmis à Anthropic pour générer une réponse</li>
+    <li>Ces échanges transitent via notre proxy sécurisé (Vercel) — ta clé API n'est jamais exposée</li>
+    <li>Anthropic ne conserve pas les messages au-delà du traitement (voir <a href="https://www.anthropic.com/privacy" target="_blank">privacy.anthropic.com</a>)</li>
+    <li>Aucun message n'est stocké sur nos serveurs</li>
+  </ul>
+
+  <h2>5. Achats intégrés (In-App Purchases)</h2>
+  <p>
+    Les abonnements Premium et Launch sont gérés par <strong>Apple App Store</strong> et <strong>RevenueCat</strong>.
+    Lanceify ne stocke jamais tes informations de paiement.
+    Consultez les politiques d'Apple et RevenueCat pour plus d'informations.
+  </p>
+
+  <h2>6. Notifications</h2>
+  <p>
+    Si tu actives les notifications, Lanceify programme des <strong>rappels locaux</strong> sur ton appareil.
+    Ces notifications sont générées sur ton téléphone, sans passer par un serveur.
+    Tu peux les désactiver à tout moment dans les réglages de l'app ou de ton iPhone.
+  </p>
+
+  <h2>7. Sécurité des données</h2>
+  <p>
+    Toutes les données de profil sont stockées localement via AsyncStorage (chiffré par iOS).
+    Les communications avec notre proxy API utilisent HTTPS/TLS.
+    Nous n'avons pas accès à tes données personnelles stockées sur ton appareil.
+  </p>
+
+  <h2>8. Tes droits</h2>
+  <p>Conformément au RGPD, tu as le droit de :</p>
+  <ul>
+    <li><strong>Supprimer</strong> toutes tes données : Profil → Réinitialiser l'app</li>
+    <li><strong>Exporter</strong> tes données : contacte-nous par email</li>
+    <li><strong>Rectifier</strong> tes données : modifiable directement dans l'app</li>
+  </ul>
+  <p>
+    La suppression via "Réinitialiser l'app" efface <strong>toutes les données locales</strong> immédiatement.
+  </p>
+
+  <h2>9. Enfants</h2>
+  <p>
+    Lanceify est destiné aux utilisateurs de <strong>12 ans et plus</strong>.
+    Nous ne collectons pas sciemment de données personnelles d'enfants de moins de 12 ans.
+  </p>
+
+  <h2>10. Modifications de cette politique</h2>
+  <p>
+    Nous pouvons mettre à jour cette politique occasionnellement.
+    Les changements significatifs seront notifiés via l'app.
+    La date de dernière mise à jour est indiquée en haut de cette page.
+  </p>
+
+  <h2>11. Contact</h2>
+  <div class="card">
+    <p>Pour toute question concernant cette politique de confidentialité :</p>
+    <p>📧 <a href="mailto:contact@lanceify.app">contact@lanceify.app</a></p>
+    <p>🌐 <a href="https://lanceify.app">lanceify.app</a></p>
+  </div>
+
+  <p class="updated">© 2026 Lanceify · Tous droits réservés</p>
+
+</div>
+</body>
+</html>
